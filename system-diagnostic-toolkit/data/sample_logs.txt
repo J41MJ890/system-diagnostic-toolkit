@@ -1,0 +1,6 @@
+2026-04-05 10:32:01 ERROR Database connection failed
+2026-04-05 10:32:05 ERROR Database connection failed
+2026-04-05 10:32:10 ERROR Timeout on service API
+2026-04-05 10:32:15 ERROR Database connection failed
+2026-04-05 10:32:20 WARNING High memory usage detected
+2026-04-05 10:32:25 ERROR Timeout on service API
